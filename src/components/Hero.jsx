@@ -7,47 +7,47 @@ function Hero() {
   };
 
   return (
-    <section id="hero" className="relative overflow-hidden">
-      <div className="mx-auto flex max-w-6xl flex-col gap-10 px-4 pb-16 pt-24 md:flex-row md:items-center md:pb-24 md:pt-28">
+    <section
+      id="hero"
+      className="relative w-full min-h-[80vh] flex items-center bg-cover bg-center bg-no-repeat hero-bg"
+    >
+      {/* Dark overlay for readability */}
+      <div className="absolute inset-0 bg-black/60" />
 
-        {/* Left side content */}
-        <div className="relative max-w-xl space-y-6">
-
-          <div className="badge">
-            <span className="h-1.5 w-1.5 rounded-full bg-red-500" />
-            <span className="text-[11px] uppercase tracking-[0.22em] text-slate-300">
-              Personal training in Detroit
-            </span>
-          </div>
-
-          <h1 className="text-4xl font-black tracking-tight text-slate-50 sm:text-5xl md:text-6xl">
-            Train smarter.{" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-rose-400 to-sky-400">
-              Book faster.
-            </span>
-          </h1>
-
-          <p className="text-sm text-slate-200 sm:text-base">
-            Strength training and one-to-one coaching built around your goals.  
-            Book sessions online and get started.
-          </p>
-
-          <div className="flex flex-wrap gap-3">
-            <button className="btn-primary text-xs" onClick={() => scrollTo("booking")}>
-              Book a session
-            </button>
-            <button className="btn-secondary text-xs" onClick={() => scrollTo("services")}>
-              View services
-            </button>
-          </div>
-
+      {/* Content */}
+      <div className="relative mx-auto max-w-6xl px-4 py-24">
+        
+        <div className="badge mb-6">
+          <span className="h-1.5 w-1.5 rounded-full bg-red-500" />
+          <span className="uppercase tracking-[0.22em] text-xs">
+            Personal Training in Detroit
+          </span>
         </div>
 
-        {/* Right side REMOVED. No booking preview. */}
+        <h1 className="text-4xl font-black sm:text-5xl md:text-6xl text-white max-w-3xl leading-tight">
+          Train smarter.{" "}
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-400 via-rose-300 to-sky-300">
+            Book faster.
+          </span>
+        </h1>
+
+        <p className="mt-4 max-w-xl text-base text-gray-200">
+          Strength training and one-to-one coaching built around your goals.
+          Book sessions online and get started.
+        </p>
+
+        <div className="mt-8 flex flex-wrap gap-4">
+          <button className="btn-primary" onClick={() => scrollTo("booking")}>
+            Book a session
+          </button>
+
+          <button className="btn-secondary" onClick={() => scrollTo("services")}>
+            View services
+          </button>
+        </div>
       </div>
     </section>
   );
 }
 
 export default Hero;
-
